@@ -1,0 +1,84 @@
+{
+  "name": "demo-rapide",
+  "version": 1,
+  "stats": {
+    "cuts": 20
+  },
+  "text": {
+    "font": "Inter-Bold",
+    "color": "#FFFFFF",
+    "stroke_color": "#000000",
+    "stroke_px": 8,
+    "pop": {
+      "pop_frames": 4,
+      "overshoot": 1.08,
+      "start_scale": 0.7
+    },
+    "size_frac": 0.1,
+    "y_frac": 0.4
+  },
+  "transitions": {
+    "hard_cut": {
+      "weight": 0.2
+    },
+    "whip_blur": {
+      "weight": 0.3,
+      "strength": 40,
+      "frames": 3,
+      "hold_frames": 1,
+      "angle": 0
+    },
+    "glitch": {
+      "weight": 0.3,
+      "rgb_shift_px": 10,
+      "bands": 5,
+      "frames": 3,
+      "band_height_px": 60,
+      "shift_px": 60
+    },
+    "flash": {
+      "weight": 0.2,
+      "color": "white",
+      "frames": 3,
+      "peak": 0.7
+    }
+  },
+  "format": {
+    "fps": 60,
+    "width": 1080,
+    "height": 1920
+  },
+  "rhythm": {
+    "segment_duration": {
+      "mean": 50,
+      "std": 20,
+      "min": 24,
+      "max": 100
+    },
+    "max_pause_frames": 20
+  },
+  "punch_zoom": {
+    "per_minute": 20,
+    "from": 1,
+    "to": [
+      1.85,
+      2.45
+    ],
+    "rise_frames": 1,
+    "hold_frames": 4,
+    "return_frames": 3,
+    "min_gap_frames": 45
+  },
+  "shake": {
+    "on_punch": true,
+    "amplitude_px": 14,
+    "freq": 12
+  },
+  "sfx": {
+    "on_transition": "whoosh",
+    "on_punch": "impact",
+    "on_glitch": "glitch",
+    "volume": 0.8,
+    "duck_db": 4
+  }
+}
